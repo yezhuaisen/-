@@ -27,7 +27,7 @@ excel-paper-figure-coach/
 ### Windows PowerShell
 
 ```powershell
-$repo = "[YOUR_REPO_URL](https://github.com/yezhuaisen/-.git)"
+$repo = "[https://github.com/yezhuaisen/-.git]"
 $tmp = Join-Path $env:TEMP "excel-paper-figure-coach"
 if (Test-Path $tmp) { Remove-Item $tmp -Recurse -Force }
 git clone $repo $tmp
@@ -39,7 +39,7 @@ Write-Host "Installed: $HOME\.claude\skills\excel-paper-figure-coach"
 ### macOS / Linux
 
 ```bash
-REPO_URL="[YOUR_REPO_URL](https://github.com/yezhuaisen/-.git)"
+REPO_URL="[https://github.com/yezhuaisen/-.git]"
 TMP_DIR="/tmp/excel-paper-figure-coach"
 rm -rf "$TMP_DIR"
 git clone "$REPO_URL" "$TMP_DIR"
